@@ -1,0 +1,26 @@
+# ninja log v5
+3	312	7866170756259879	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Obj/CMSIS_6603591812247902717.dir/system_stm32h5xx.o	2e110e9e73c819cd
+6	316	7866170756259879	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Obj/STM32H5xx_HAL_Driver_4738142889194017749.dir/stm32h5xx_hal_pwr.o	f740088e790b4364
+12	320	7866170756093140	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Obj/Core_13247989168731456611.dir/stm32h5xx_it.o	5f4ae7bbb1102d18
+4	337	7866170756426639	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Obj/STM32H5xx_HAL_Driver_4738142889194017749.dir/stm32h5xx_hal.o	598b866fc9c737e0
+8	352	7866170756594341	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Obj/STM32H5xx_HAL_Driver_4738142889194017749.dir/stm32h5xx_hal_cortex.o	d30d118dc015ce95
+10	388	7866170757053104	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Obj/Core_13247989168731456611.dir/stm32h5xx_hal_msp.o	fc52ad5d686c0401
+18	455	7866170757732572	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Obj/STM32H5xx_HAL_Driver_4738142889194017749.dir/stm32h5xx_hal_exti.o	37f72072156c0b15
+1	467	7866170757225838	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Obj/Core_13247989168731456611.dir/main.o	49d3a0d24a4fb292
+20	471	7866170757664875	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Obj/STM32H5xx_HAL_Driver_4738142889194017749.dir/stm32h5xx_hal_flash.o	42c394752b323669
+389	475	7866170757929451	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Obj/EWARM_18443280873093131863.dir/startup_stm32h503xx.o	880787a1687e9352
+313	540	7866170758428811	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Obj/STM32H5xx_HAL_Driver_4738142889194017749.dir/stm32h5xx_hal_iwdg.o	bc082de2f40a98ad
+31	574	7866170758940243	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Obj/STM32H5xx_HAL_Driver_4738142889194017749.dir/stm32h5xx_hal_icache.o	f0e75c0dffe9c83d
+354	598	7866170759096382	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Obj/STM32H5xx_HAL_Driver_4738142889194017749.dir/stm32h5xx_hal_pwr_ex.o	cee2b6707f0bd466
+15	618	7866170759096382	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Obj/STM32H5xx_HAL_Driver_4738142889194017749.dir/stm32h5xx_hal_dma.o	d63bb3ad69e171ce
+25	641	7866170759450397	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Obj/STM32H5xx_HAL_Driver_4738142889194017749.dir/stm32h5xx_hal_flash_ex.o	fa38de0c9042194a
+456	658	7866170759783693	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Obj/STM32H5xx_HAL_Driver_4738142889194017749.dir/stm32h5xx_hal_spi_ex.o	62eb74ae782d9352
+28	679	7866170759929648	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Obj/STM32H5xx_HAL_Driver_4738142889194017749.dir/stm32h5xx_hal_gpio.o	b188080716fbc12e
+468	741	7866170760601037	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Obj/STM32H5xx_HAL_Driver_4738142889194017749.dir/stm32h5xx_hal_uart_ex.o	17f7ab961f6c9e8f
+322	806	7866170761098270	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Obj/STM32H5xx_HAL_Driver_4738142889194017749.dir/stm32h5xx_hal_rcc.o	d50009f4ee7c4aba
+318	941	7866170762601778	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Obj/STM32H5xx_HAL_Driver_4738142889194017749.dir/stm32h5xx_hal_rcc_ex.o	d4935a3e4f695152
+23	1096	7866170764120765	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Obj/STM32H5xx_HAL_Driver_4738142889194017749.dir/stm32h5xx_hal_dma_ex.o	9ea75abe1d20045e
+338	1180	7866170764935981	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Obj/STM32H5xx_HAL_Driver_4738142889194017749.dir/stm32h5xx_hal_spi.o	7e3b5590f4197ee2
+473	1284	7866170765936782	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Obj/STM32H5xx_HAL_Driver_4738142889194017749.dir/stm32h5xx_hal_uart.o	c4310866a17ece7e
+1285	1418	7866170767361171	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Exe/Optic_Test.out	433eaa70c0a1bf13
+1419	1455	7866170767790002	D:/Project/Study/Optic_Test/EWARM/Optic_Test/Exe/Optic_Test.hex	66dbb70ddccdad00

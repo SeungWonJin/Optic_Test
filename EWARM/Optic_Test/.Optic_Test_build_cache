@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BuildDb>
+    <Tool>
+        <Name>linker</Name>
+        <Parent>
+            <Path>D:\Project\Study\Optic_Test\EWARM\Optic_Test\Exe\Optic_Test.out</Path>
+            <Output>
+                <Path>D:\Project\Study\Optic_Test\EWARM\Optic_Test\List\Optic_Test.map</Path>
+            </Output>
+        </Parent>
+    </Tool>
+</BuildDb>
